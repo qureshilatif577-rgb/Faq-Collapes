@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+
+body {
+    background: #f3d8d8;
+    font-family: math;
+}
+
+.container {
+    max-width: 679px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.faq {
+    border: 1px solid white;
+    background: transparent;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.faq.active {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1), 0 3px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+.faq.active::before,
+.faq.active::after {
+    content: '\f075';
+    font-family: 'Font Awesome 5 Free';
+    color: #2ecc71;
+    font-size: 7rem;
+    position: absolute;
+    opacity: 0.2;
+    top: 20px;
+    left: 20px;
+    z-index: 0;
+}
+
+.faq.active::before {
+    color: #3498db;
+    top: -10px;
+    left: -30px;
+    transform: rotateY(180deg);
+}
+
+.faq .text {
+    display: none;
+}
+
+.faq.active .text {
+    display: block;
+}
+
+.toggle {
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 17px;
+    position: absolute;
+    top: 41px;
+    right: 30px;
+    height: 34px;
+    width: 34px;
+    cursor: pointer;
+}
+
+.faq.active .toggle {
+    background-color: rgb(202, 224, 202);
+}
+
+.toggle .fa-x {
+    display: none;
+}
+
+.faq.active .toggle .fa-x {
+    display: block;
+}
+
+.faq.active .toggle .fa-angle-down {
+    display: none;
+}
